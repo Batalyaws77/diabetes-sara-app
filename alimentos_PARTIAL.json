@@ -1,0 +1,897 @@
+{
+    "version": "3.0",
+    "lastUpdated": "2026-02-08",
+    "note": "1 RACIÓN = 10g de carbohidratos. Datos extraídos de PDF oficial. LIBRE = 0g HC",
+    "categories": [
+        {
+            "id": "cereales",
+            "nombre": "Cereales y derivados",
+            "alimentos": [
+                {
+                    "nombre": "Arroz",
+                    "porcion": "13 g",
+                    "pesoTotal": "35 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 70,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Arroz integral",
+                    "porcion": "13 g",
+                    "pesoTotal": "40 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 50,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Avena",
+                    "porcion": "15 g",
+                    "pesoTotal": "34 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Cebada",
+                    "porcion": "13 g",
+                    "pesoTotal": "42 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Centeno",
+                    "porcion": "13 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Copos de avena",
+                    "porcion": "15 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Cus-cus",
+                    "porcion": "15 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 65,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Galletas de mantequilla",
+                    "porcion": "15 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 55,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Galletas diet-fibra s/azúcar",
+                    "porcion": "16 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Galletas tipo María",
+                    "porcion": "14 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 70,
+                    "observaciones": "3 galletas"
+                },
+                {
+                    "nombre": "Harina de arroz",
+                    "porcion": "13 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Harina de avena",
+                    "porcion": "15 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Harina de cebada",
+                    "porcion": "13 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Harina de centeno",
+                    "porcion": "13 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Harina de maíz",
+                    "porcion": "15 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Harina de soja",
+                    "porcion": "56 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Harina de trigo",
+                    "porcion": "15 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Macarrones, fideos, etc",
+                    "porcion": "15 g",
+                    "pesoTotal": "50 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 46,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Maíz",
+                    "porcion": "50 g",
+                    "pesoTotal": "95 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Maíz mazorca",
+                    "porcion": "14 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pan de avena",
+                    "porcion": "25 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pan de cebada",
+                    "porcion": "25 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pan de centeno",
+                    "porcion": "21 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pan de maíz",
+                    "porcion": "21 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pan de molde blanco",
+                    "porcion": "22 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 85,
+                    "observaciones": "1 rebanada"
+                },
+                {
+                    "nombre": "Pan de pita",
+                    "porcion": "20 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 65,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pan de trigo blanco",
+                    "porcion": "20 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 70,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pan de trigo integral",
+                    "porcion": "23 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 45,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pan de trigo tostado (biscotes)",
+                    "porcion": "15 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 70,
+                    "observaciones": "2 rebanadas"
+                },
+                {
+                    "nombre": "Pan de Viena",
+                    "porcion": "18 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pan sin gluten",
+                    "porcion": "20 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 95,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pasta al huevo",
+                    "porcion": "15 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 46,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Quinua",
+                    "porcion": "16 g",
+                    "pesoTotal": "48 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 35,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Sémola",
+                    "porcion": "14 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 65,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Tapioca",
+                    "porcion": "12 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 85,
+                    "observaciones": ""
+                }
+            ]
+        },
+        {
+            "id": "leguminosas",
+            "nombre": "Leguminosas",
+            "alimentos": [
+                {
+                    "nombre": "Garbanzos",
+                    "porcion": "20 g",
+                    "pesoTotal": "55 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 30,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Guisantes frescos",
+                    "porcion": "80 g",
+                    "pesoTotal": "95 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 35,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Guisantes secos",
+                    "porcion": "18 g",
+                    "pesoTotal": "50 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 25,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Guisantes en conserva",
+                    "porcion": "100 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 35,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Guisantes congelados",
+                    "porcion": "80 g",
+                    "pesoTotal": "100 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 35,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Habas frescas",
+                    "porcion": "90 g",
+                    "pesoTotal": "75 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 40,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Habas secas",
+                    "porcion": "20 g",
+                    "pesoTotal": "50 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Judías blancas",
+                    "porcion": "20 g",
+                    "pesoTotal": "55 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 35,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Judías rojas",
+                    "porcion": "20 g",
+                    "pesoTotal": "60 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 35,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Lentejas",
+                    "porcion": "20 g",
+                    "pesoTotal": "50 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 30,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Soja fresca",
+                    "porcion": "100 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 15,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Soja seca en grano",
+                    "porcion": "30 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 15,
+                    "observaciones": ""
+                }
+            ]
+        },
+        {
+            "id": "tuberculos",
+            "nombre": "Tubérculos y hortalizas",
+            "alimentos": [
+                {
+                    "nombre": "Acedera",
+                    "porcion": "312 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Acelgas",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Achicoria",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Ajo (bulbo)",
+                    "porcion": "40 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 30,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Alcachofas",
+                    "porcion": "345 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Apio",
+                    "porcion": "434 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Batata-Boniato",
+                    "porcion": "41 g",
+                    "pesoTotal": "50 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 50,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Berenjenas",
+                    "porcion": "300 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Berros",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Berzas",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Borraja",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Brócoli (Brécol)",
+                    "porcion": "357 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Calabaza",
+                    "porcion": "200 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Calabacín",
+                    "porcion": "476 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Cardo",
+                    "porcion": "300 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Cardillo",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Cebolla",
+                    "porcion": "172 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Cebolla frita (aros)",
+                    "porcion": "100 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Cebolleta",
+                    "porcion": "150 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Col",
+                    "porcion": "217 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Col ácida",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Col rizada",
+                    "porcion": "416 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Coles de Bruselas",
+                    "porcion": "263 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Champiñón",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Chirivía",
+                    "porcion": "75 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Endivias",
+                    "porcion": "300 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Escarola",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Espárragos",
+                    "porcion": "454 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": "8 /10 grandes"
+                },
+                {
+                    "nombre": "Espinacas",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Espinacas congeladas",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Grelos",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Judías verdes",
+                    "porcion": "250 g",
+                    "pesoTotal": "300 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Lechuga",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Lombarda",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Nabos",
+                    "porcion": "300 g",
+                    "pesoTotal": "330 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 30,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Palmitos naturales",
+                    "porcion": "200 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 20,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Patata",
+                    "porcion": "65 g",
+                    "pesoTotal": "65 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 65,
+                    "observaciones": "1/2 pequeña"
+                },
+                {
+                    "nombre": "Patata asada",
+                    "porcion": null,
+                    "pesoTotal": "35 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 90,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Patata frita (tipo casero)",
+                    "porcion": null,
+                    "pesoTotal": "35 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 70,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Patata frita (tipo inglés o chips)",
+                    "porcion": null,
+                    "pesoTotal": "20 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 70,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Patata en puré",
+                    "porcion": null,
+                    "pesoTotal": "73 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 90,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Patata en copos para puré",
+                    "porcion": "15 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 85,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Patata (fécula)",
+                    "porcion": "12 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 95,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pepino",
+                    "porcion": "476 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Perejil",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pimienta",
+                    "porcion": "24 g (LIBRE)",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Pimiento verde o rojo",
+                    "porcion": "200 g",
+                    "pesoTotal": "250 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Puerro",
+                    "porcion": "250 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Rábanos",
+                    "porcion": "300 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Remolacha",
+                    "porcion": "150 g",
+                    "pesoTotal": "168 g",
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 30,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Repollo",
+                    "porcion": "300 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Ruibarbo",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Setas",
+                    "porcion": "300 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Soja en brotes",
+                    "porcion": "250 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Tomate",
+                    "porcion": "300 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 30,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Tomate frito",
+                    "porcion": "250 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 45,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Tomate jugo",
+                    "porcion": "294 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 35,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Trufa",
+                    "porcion": "77 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Trufa seca",
+                    "porcion": "LIBRE",
+                    "pesoTotal": null,
+                    "carbohidratos": 0,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Verduras en juliana",
+                    "porcion": "200 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": null,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Zanahoria cruda",
+                    "porcion": "150 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 30,
+                    "observaciones": ""
+                },
+                {
+                    "nombre": "Zanahoria cocida",
+                    "porcion": "200 g",
+                    "pesoTotal": null,
+                    "carbohidratos": 10,
+                    "indiceGlucemico": 85,
+                    "observaciones": ""
+                }
+            ]
+        }
+    ]
+}

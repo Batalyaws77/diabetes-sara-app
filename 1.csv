@@ -1,0 +1,125 @@
+Categoría,Alimento,Peso Crudo (Porción),Peso Cocido,Carbohidratos (g),Índice Glucémico,Observaciones
+Cereales y derivados,Arroz,13 g,35 g,10,70,
+Cereales y derivados,Pan integral,13 g,13 g,10,,
+Cereales y derivados,Avena,15 g,34 g,10,,
+Cereales y derivados,Cebada,13 g,42 g,10,,
+Cereales y derivados,Centeno,13 g,13 g,10,,
+Cereales y derivados,Cous cous,15 g,15 g,10,65,
+Cereales y derivados,Galletas de mantequilla,15 g,15 g,10,55,
+Cereales y derivados,Galletas tipo María integral,14 g,14 g,10,70,3 galletas
+Cereales y derivados,Harina de arroz,13 g,13 g,10,,
+Cereales y derivados,Harina de avena,13 g,13 g,10,,
+Cereales y derivados,Harina de cebada,13 g,13 g,10,,
+Cereales y derivados,Harina de centeno,13 g,13 g,10,,
+Cereales y derivados,Harina de maíz,15 g,15 g,10,,
+Cereales y derivados,Harina de soja,53 g,53 g,10,,
+Cereales y derivados,Harina de trigo,15 g,15 g,10,,
+Cereales y derivados,Maíz (elotes),50 g,95 g,10,,
+Cereales y derivados,Maíz mazorca,14 g,50 g,10,,
+Cereales y derivados,Pan de avena,23 g,23 g,10,,
+Cereales y derivados,Pan de centeno,21 g,21 g,10,,
+Cereales y derivados,Pan de maíz,21 g,21 g,10,,
+Cereales y derivados,Pan de molde blanco,22 g,22 g,10,85,1 rebanada
+Cereales y derivados,Pan de molde integral,24 g,24 g,10,,1 rebanada
+Cereales y derivados,Pan de trigo blanco (baguette),20 g,20 g,10,70,2 rebanadas
+Cereales y derivados,Pan de trigo integral,23 g,23 g,10,45,2 rebanadas
+Cereales y derivados,Pan sin gluten,20 g,20 g,10,95,
+Cereales y derivados,Pan tostado,15 g,15 g,10,70,2 rebanadas
+Cereales y derivados,Sémola,14 g,14 g,10,65,
+Cereales y derivados,Trigo,13 g,13 g,10,,
+Leguminosas,Garbanzos,20 g,55 g,10,30,
+Leguminosas,Garbanzos frescos,40 g,40 g,10,30,
+Leguminosas,Guisantes secos,18 g,50 g,10,25,
+Leguminosas,Guisantes en conserva,100 g,100 g,10,35,
+Leguminosas,Habas frescas,50 g,75 g,10,40,
+Leguminosas,Habas secas,20 g,50 g,10,,
+Leguminosas,Judías blancas,20 g,55 g,10,35,
+Leguminosas,Lentejas,20 g,50 g,10,30,
+Leguminosas,Soja fresca,100 g,100 g,10,15,
+Leguminosas,Soja seca en grano,30 g,30 g,10,15,
+Tubérculos y hortalizas,Ajo (bulbo),40 g,40 g,10,30,
+Tubérculos y hortalizas,Boniato,41 g,50 g,10,50,
+Tubérculos y hortalizas,Patata,65 g,85 g,10,65,1/2 pequeña
+Tubérculos y hortalizas,Patata asada,35 g,35 g,10,90,
+Tubérculos y hortalizas,Patata en puré,73 g,73 g,10,90,
+Tubérculos y hortalizas,Patata frita (tipo casero),35 g,35 g,10,70,
+Tubérculos y hortalizas,Patata frita (tipo inglés o chips),20 g,20 g,10,70,
+Tubérculos y hortalizas,Patata en copos para puré,15 g,15 g,10,85,
+Tubérculos y hortalizas,Patata (fécula),12 g,12 g,10,95,
+Tubérculos y hortalizas,Yuca,50 g,50 g,10,,
+Tubérculos y hortalizas,Zanahoria cruda,150 g,150 g,10,30,
+Tubérculos y hortalizas,Zanahoria cocida,200 g,200 g,10,85,
+Frutas frescas,Aguacate,LIBRE,LIBRE,0,,alto contenido en grasa
+Frutas frescas,Albaricoque,100 g,100 g,10,30,2 medianos
+Frutas frescas,Arándanos,100 g,100 g,10,25,
+Frutas frescas,Brevas,65 g,65 g,10,35,1 normal
+Frutas frescas,Caqui,65 g,65 g,10,50,1 mediano
+Frutas frescas,Castañas,25 g,25 g,10,65,5 normales
+Frutas frescas,Cerezas,70 g,70 g,10,25,10 grandes
+Frutas frescas,Chirimoyas,70 g,70 g,10,35,
+Frutas frescas,Ciruela,75 g,75 g,10,35,2 medianas
+Frutas frescas,Coco,160 g,160 g,10,35,Sin cáscara
+Frutas frescas,Dátil,15 g,15 g,10,70,2 normales
+Frutas frescas,Frambuesa,145 g,145 g,10,25,
+Frutas frescas,Fresa,150 g,150 g,10,25,
+Frutas frescas,Fresón,150 g,150 g,10,25,
+Frutas frescas,Granada,62 g,62 g,10,35,
+Frutas frescas,Higos,80 g,80 g,10,35,1 normal
+Frutas frescas,Kiwi,100 g,100 g,10,50,
+Frutas frescas,Limón,125 g,125 g,10,20,
+Frutas frescas,Mandarina,100 g,100 g,10,30,1 normal
+Frutas frescas,Mango,70 g,70 g,10,50,1/2 pequeño
+Frutas frescas,Manzana,80 g,80 g,10,35,1 pequeña
+Frutas frescas,Melocotón,100 g,100 g,10,35,1 mediano
+Frutas frescas,Melocotón en conserva,50 g,50 g,10,55,
+Frutas frescas,Melón,150 g,150 g,10,60,
+Frutas frescas,Naranja,100 g,100 g,10,35,1 pequeña
+Frutas frescas,Nectarina,100 g,100 g,10,35,
+Frutas frescas,Nísperos,100 g,100 g,10,55,
+Frutas frescas,Papaya,125 g,125 g,10,55,
+Frutas frescas,Paraguaya,100 g,100 g,10,35,
+Frutas frescas,Pera,75 g,75 g,10,30,1 pequeña
+Frutas frescas,Peras en conserva,53 g,53 g,10,55,
+Frutas frescas,Piña,100 g,100 g,10,45,
+Frutas frescas,Piña en conserva,65 g,65 g,10,65,
+Frutas frescas,Plátano (poco/no maduro),50 g,50 g,10,45,1/2 pequeño
+Frutas frescas,Plátano (maduro),50 g,50 g,10,60,
+Frutas frescas,Pomelo,160 g,160 g,10,30,1/2 normal
+Frutas frescas,Sandía,200 g,200 g,10,75,
+Frutas frescas,Uvas blancas,62 g,62 g,10,45,
+Frutas frescas,Uvas negras,69 g,69 g,10,45,
+Frutos secos y encurtidos,Almendras,150 g,150 g,10,,sin cáscara
+Frutos secos y encurtidos,Anacardos,33 g,33 g,10,,
+Frutos secos y encurtidos,Avellanas,90 g,90 g,10,,sin cáscara
+Frutos secos y encurtidos,Cacahuetes,100 g,100 g,10,14,sin cáscara
+Frutos secos y encurtidos,Castañas secas,24 g,24 g,10,60,
+Frutos secos y encurtidos,Ciruela pasa,15 g,15 g,10,40,
+Frutos secos y encurtidos,Dátiles secos,15 g,15 g,10,70,
+Frutos secos y encurtidos,Higos secos,15 g,15 g,10,40,1 normal
+Frutos secos y encurtidos,Nueces,83 g,83 g,10,,sin cáscara
+Frutos secos y encurtidos,Pipas de calabaza,55 g,55 g,10,25,
+Frutos secos y encurtidos,Pipas de girasol,50 g,50 g,10,35,
+Frutos secos y encurtidos,Piñones,49 g,49 g,10,,sin cáscara
+Frutos secos y encurtidos,Pistachos,60 g,60 g,10,,
+Frutos secos y encurtidos,Uvas pasas,14 g,14 g,10,65,2 cucharadas
+Lácteos y derivados,Cuajada,150 g,150 g,10,35,
+Lácteos y derivados,Helado crema,40 g,40 g,10,60,1/2 bola
+Lácteos y derivados,Helado polo,90 g,90 g,10,65,
+Lácteos y derivados,Kéfir,200 g,200 g,10,35,
+Lácteos y derivados,Leche de almendras en polvo,16 g,16 g,10,30,
+Lácteos y derivados,Leche de soja,340 cc,340 cc,10,30,
+Lácteos y derivados,Leche de vaca,200 cc,200 cc,10,30,
+Lácteos y derivados,Leche de vaca desnatada,200 cc,200 cc,10,30,
+Lácteos y derivados,Leche condensada,18 g,18 g,10,,
+Lácteos y derivados,Natillas,65 g,65 g,10,,
+Lácteos y derivados,Petit suisse sabor frutas,65 g,65 g,10,,
+Lácteos y derivados,Queso de Burgos,300 g,300 g,10,,
+Lácteos y derivados,Queso emmental,LIBRE,LIBRE,0,,
+Lácteos y derivados,Queso gorgonzola,LIBRE,LIBRE,0,,
+Lácteos y derivados,Queso gruyere,LIBRE,LIBRE,0,,
+Lácteos y derivados,Queso manchego,LIBRE,LIBRE,0,,
+Lácteos y derivados,Queso Roquefort,LIBRE,LIBRE,0,,
+Lácteos y derivados,Yogur desnatado,225 g,225 g,10,35,1 ¾ unidad
+Lácteos y derivados,Yogur desnatado sabor frutas,125 g,125 g,10,35,1 unidad
+Lácteos y derivados,Yogur natural,250 g,250 g,10,35,2 unidades
+Lácteos y derivados,Yogur sabor frutas,75 g,75 g,10,35,3/4 unidad

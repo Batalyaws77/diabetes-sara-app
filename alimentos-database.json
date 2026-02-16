@@ -1,0 +1,94 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-01-25",
+  "categories": [
+    {
+      "id": "cereales",
+      "nombre": "Cereales y derivados",
+      "alimentos": [
+        { "nombre": "Arroz", "porcion": "11.5 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Pan integral", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Avena", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Cebada", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Centeno", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Cous cous", "porcion": "15 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Galletas de mantequilla", "porcion": "15 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Galletas tipo María integral", "porcion": "13 g", "carbohidratos": 10, "racion": "3 galletas" },
+        { "nombre": "Harina de arroz", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Harina de avena", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Harina de cebada", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Harina de centeno", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Harina de maíz", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Harina de soja", "porcion": "53 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Harina de trigo", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Maíz (maíz, elotes, etc.)", "porcion": "15 g", "carbohidratos": 10, "racion": "40-55" },
+        { "nombre": "Maíz mazorca", "porcion": "50 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Maíz moreno", "porcion": "14 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Pan de avena", "porcion": "17 g", "carbohidratos": 10, "racion": "1 RACIÓN" }
+      ]
+    },
+    {
+      "id": "verduras",
+      "nombre": "Verduras y hortalizas",
+      "alimentos": [
+        { "nombre": "Pan de centeno", "porcion": "25 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Pan de maíz", "porcion": "21 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Pan de molde blanco", "porcion": "23 g", "carbohidratos": 10, "racion": "1 rebanada" },
+        { "nombre": "Pan de molde integral", "porcion": "24 g", "carbohidratos": 10, "racion": "1 rebanada" },
+        { "nombre": "Pan de trigo blanco (baguette)", "porcion": "18 g", "carbohidratos": 10, "racion": "2 rebanadas" },
+        { "nombre": "Pan de trigo integral", "porcion": "20 g", "carbohidratos": 10, "racion": "2 rebanadas" },
+        { "nombre": "Pan sin gluten", "porcion": "19 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Pan tostado", "porcion": "12 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Sémola", "porcion": "16 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Trigo", "porcion": "13 g", "carbohidratos": 10, "racion": "1 RACIÓN" }
+      ]
+    },
+    {
+      "id": "leguminosas",
+      "nombre": "Leguminosas",
+      "alimentos": [
+        { "nombre": "Garbanzos", "porcion": "20 g", "carbohidratos": 10, "racion": "30" },
+        { "nombre": "Garbanzos frescos", "porcion": "40 g", "carbohidratos": 10, "racion": "30" },
+        { "nombre": "Guisantes secos", "porcion": "14 g", "carbohidratos": 10, "racion": "25" },
+        { "nombre": "Guisantes en conserva", "porcion": "100 g", "carbohidratos": 10, "racion": "30" },
+        { "nombre": "Habas frescas", "porcion": "70 g", "carbohidratos": 10, "racion": "30" },
+        { "nombre": "Habas secas", "porcion": "20 g", "carbohidratos": 10, "racion": "40" },
+        { "nombre": "Judías blancas", "porcion": "20 g", "carbohidratos": 10, "racion": "30" },
+        { "nombre": "Lentejas", "porcion": "20 g", "carbohidratos": 10, "racion": "30" },
+        { "nombre": "Soja fresca", "porcion": "100 g", "carbohidratos": 10, "racion": "30" },
+        { "nombre": "Soja seca en grano", "porcion": "40 g", "carbohidratos": 10, "racion": "15" }
+      ]
+    },
+    {
+      "id": "tuberculos",
+      "nombre": "Tubérculos y hortalizas",
+      "alimentos": [
+        { "nombre": "Acelgas", "porcion": "LIBRE", "carbohidratos": 0, "racion": "LIBRE" },
+        { "nombre": "Apio", "porcion": "LIBRE", "carbohidratos": 0, "racion": "LIBRE" },
+        { "nombre": "Alcachofas", "porcion": "30 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Ajo tierno", "porcion": "30 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Berenjena", "porcion": "43 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Boniato", "porcion": "41 g", "carbohidratos": 10, "racion": "70" },
+        { "nombre": "Brócoli", "porcion": "LIBRE", "carbohidratos": 0, "racion": "LIBRE" },
+        { "nombre": "Calabacín", "porcion": "LIBRE", "carbohidratos": 0, "racion": "LIBRE" },
+        { "nombre": "Calabaza", "porcion": "200 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Cardo", "porcion": "LIBRE", "carbohidratos": 0, "racion": "1 RACIÓN" },
+        { "nombre": "Cebolla", "porcion": "100 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Cebolla frita (pote)", "porcion": "100 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Col de Bruselas", "porcion": "100 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Col verde", "porcion": "LIBRE", "carbohidratos": 0, "racion": "1 RACIÓN" },
+        { "nombre": "Coliflor", "porcion": "416 g", "carbohidratos": 10, "racion": "1 RACIÓN" },
+        { "nombre": "Chiles de Padrón", "porcion": "200 g", "carbohidratos": 10, "racion": "1 RACIÓN" }
+      ]
+    },
+    {
+      "id": "frutas_frescas",
+      "nombre": "Frutas frescas",
+      "alimentos": [
+        { "nombre": "Aguacate", "porcion": "LIBRE", "carbohidratos": 0, "racion": "sin contar en grasa" },
+        { "nombre": "Albaricoque", "porcion": "100 g", "carbohidratos": 10, "racion": "2 medianos" },
+        { "nombre": "Albaricoque en conserva", "porcion": "84 g", "carbohidratos": 10, "racion": "1 RACIÓN" }
+      ]
+    }
+  ]
+}
